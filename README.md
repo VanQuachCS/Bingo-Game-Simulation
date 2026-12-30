@@ -1,0 +1,3 @@
+- Developed an interactive, console-based Bingo game in C that generates randomized 5 × 5 Bingo cards and calls unique numbers from 1 to 75.
+- Implemented duplicate detection, player input validation, and winning-condition checks for rows, columns, and diagonals.
+- Utilized multidimensional arrays, modular functions, random number generation, and file handling to record Bingo cards and called numbers.
